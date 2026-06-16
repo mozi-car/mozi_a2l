@@ -1,0 +1,61 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-primary: #1b1b1c;
+  --bg-secondary: #252526;
+  --bg-tertiary: #2d2d30;
+  --bg-panel: #202020;
+  --bg-hover: #2a2d2e;
+  --bg-active: #37373d;
+  --fg-primary: #d4d4d4;
+  --fg-secondary: #9da0a6;
+  --fg-active: #ffffff;
+  --accent: #2ea043;
+  --accent-blue: #007acc;
+  --accent-hover: #3fb950;
+  --danger: #f85149;
+  --border: #3c3c3c;
+  --border-soft: #2f3033;
+  --title-bg: #a71919;
+  --status-bg: #007acc;
+  --status-fg: #ffffff;
+  --font-mono: "Cascadia Code", "Fira Code", "JetBrains Mono", Consolas, monospace;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--fg-primary);
+  background: var(--bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(0, 122, 204, 0.45);
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+}

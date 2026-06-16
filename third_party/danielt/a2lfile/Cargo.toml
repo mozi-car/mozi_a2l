@@ -1,0 +1,10 @@
+[workspace]
+members = [
+    "a2lfile",
+    "a2lmacros",
+]
+resolver = "2"
+
+[patch.crates-io]
+a2lfile = { path = "a2lfile" }
+a2lmacros = { path = "a2lmacros" }

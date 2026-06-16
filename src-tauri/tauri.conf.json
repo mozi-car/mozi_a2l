@@ -1,0 +1,29 @@
+{
+  "productName": "mozi.-a2l",
+  "version": "0.1.0",
+  "identifier": "com.clipping.mozi-a2l",
+  "build": {
+    "beforeDevCommand": "npm --prefix src run dev",
+    "beforeBuildCommand": "npm --prefix src run build",
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../src/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "mozi.-a2l",
+        "width": 1200,
+        "height": 800,
+        "maximized": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["appimage"],
+    "icon": ["icons/icon.png"]
+  }
+}

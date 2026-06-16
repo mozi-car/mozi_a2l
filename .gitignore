@@ -1,23 +1,43 @@
-### AL ###
-#Template for AL projects for Dynamics 365 Business Central
-#launch.json folder
+# Rust / Tauri
+src-tauri/target/
+crates/**/target/
+third_party/**/target/
+**/target/
+
+# Frontend
+src/node_modules/
+src/dist/
+src/dist-ssr/
+src/tsconfig.tsbuildinfo
+
+# Local diagnostics and large user inputs
+a2lfile-main/
+.scratch/
+elf_diag_output.txt
+
+# Firmware / calibration / generated artifacts
+*.elf
+*.out
+*.o
+*.a2l
+*.7z
+*.zip
+*.log
+*.deb
+*.AppImage
+*.rpm
+*.pdb
+*.exe
+
+# Vendored upstream test binaries are not needed for this app repo
+third_party/**/fixtures/bin/*.pdb
+third_party/**/fixtures/bin/*.exe
+third_party/**/fixtures/bin/*.elf
+third_party/**/fixtures/bin/*.out
+third_party/**/fixtures/bin/*.zip
+
+# OS / editor
+.DS_Store
 .vscode/
-#Cache folder
-.alcache/
-#Symbols folder
-.alpackages/
-#Snapshots folder
-.snapshots/
-#Testing Output folder
-.output/
-#Extension App-file
-*.app
-#Rapid Application Development File
-rad.json
-#Translation Base-file
-*.g.xlf
-#License-files
-*.bclicense
-*.flf
-#Test results file
-TestResults.xml
+.idea/
+*.tsbuildinfo

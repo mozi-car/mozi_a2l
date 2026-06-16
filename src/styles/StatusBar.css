@@ -1,0 +1,28 @@
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 22px;
+  padding: 0 12px;
+  background: var(--status-bg);
+  color: var(--status-fg);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  user-select: none;
+}
+
+.status-success {
+  background: #1f6f3f;
+}
+
+.status-error {
+  background: #a71919;
+}
+
+.status-info {
+  background: var(--accent-blue);
+}
+
+.status-left {
+  font-weight: 700;
+}

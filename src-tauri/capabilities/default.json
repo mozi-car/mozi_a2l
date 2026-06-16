@@ -1,0 +1,9 @@
+{
+  "identifier": "default",
+  "description": "Default permissions for rust-a2l",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "dialog:default"
+  ]
+}
